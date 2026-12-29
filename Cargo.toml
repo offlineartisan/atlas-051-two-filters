@@ -1,6 +1,6 @@
 [package]
 name = "atlas-051-two-filters"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Dual-filter audio effect plugin (CLAP/VST3/AU)"
