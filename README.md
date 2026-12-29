@@ -1,10 +1,16 @@
 # atlas-051-two-filters
 
-Dual-filter audio effect plugin (CLAP/VST3/AU)
+**Forked filters** · Combine a low-pass filter and feedback comb.
+
+![Atlas 051 Forked filters CLAP editor with Resonance, Feedback, Cutoff and Blend controls](docs/screenshot.png)
+
+[More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [baconpaul/two-filters](https://github.com/baconpaul/two-filters) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Dual-filter audio effect plugin (CLAP/VST3/AU)
 
 ## Download (Linux & macOS CLAP)
 
